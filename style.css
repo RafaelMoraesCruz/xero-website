@@ -1,0 +1,195 @@
+/*
+ * ARQUIVO CSS PARA O SITE XÊRO
+ * Paleta de cores extraída da logo:
+ * Terracota (Primária): #C86A4A
+ * Pêssego (Secundária): #F0DBC7
+ * Fundo Cinza (BG): #EAEAEA
+ * Texto Escuro: #333
+*/
+
+:root {
+    --color-primary: #C86A4A;   /* Terracota / Laranja Queimado */
+    --color-secondary: #F0DBC7; /* Pêssego / Bege Claro */
+    --color-background: #EAEAEA; /* Cinza claro do fundo da logo */
+    --color-text: #333333;
+    --color-white: #FFFFFF;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--color-text);
+    line-height: 1.7;
+    padding-top: 70px; /* Ajuste para o conteúdo não ficar atrás do header fixo */
+}
+
+h1, h2, h3, h4, h5, h6, .navbar-brand {
+    font-weight: 500;
+}
+
+/* Títulos das seções com a cor primária */
+.section-title {
+    color: var(--color-primary);
+    font-weight: 700;
+}
+
+/* --- 1. Cabeçalho --- */
+.navbar-nav .nav-link {
+    font-weight: 500;
+    color: var(--color-text);
+    transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: var(--color-primary);
+}
+
+/* --- 2. Seção Hero --- */
+.hero-section {
+    background-color: var(--color-secondary); /* Cor pêssego/bege da logo */
+    min-height: 80vh; /* Altura da seção */
+    color: var(--color-text);
+    display: flex; /* Adicionado para garantir alinhamento */
+    align-items: center; /* Adicionado para garantir alinhamento */
+}
+
+.hero-section h1 {
+    color: var(--color-primary);
+    font-weight: 700;
+}
+
+/* --- Botões --- */
+.btn-primary {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+    font-weight: 500;
+    padding: 10px 30px;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #a85435; /* Tom mais escuro da primária */
+    border-color: #a85435;
+    transform: translateY(-2px); /* Efeito de "levantar" */
+}
+
+.btn-outline-primary {
+    color: var(--color-primary);
+    border-color: var(--color-primary);
+    font-weight: 500;
+}
+
+.btn-outline-primary:hover {
+    color: var(--color-white);
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+}
+
+
+/* --- 4. Coleção (Recipientes e Aromas) --- */
+.bg-light-custom {
+    background-color: var(--color-background); /* Cor cinza claro da logo */
+}
+
+/* 4.1. Estilo para os cards de Recipiente */
+.recipient-card {
+    border: none;
+    background-color: var(--color-white);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    border-radius: 0.375rem; /* Padrão do Bootstrap */
+    overflow: hidden; /* Para a imagem arredondada */
+    text-align: center;
+}
+
+.recipient-card img {
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+
+.recipient-card .card-body {
+    padding: 1.5rem;
+}
+
+.recipient-card .card-title {
+    color: var(--color-primary);
+    font-weight: 700;
+}
+
+.recipient-card .card-text {
+    font-size: 0.95rem;
+    color: #555;
+}
+
+
+/* 4.2. Estilo para a Lista de Aromas */
+.aroma-list {
+    list-style: none; /* Remove os marcadores padrão */
+    padding-left: 0;
+}
+
+.aroma-list li {
+    background-color: var(--color-white); /* Fundo branco para cada item */
+    padding: 1.5rem;
+    margin-bottom: 1rem; /* Espaçamento entre os aromas */
+    border-radius: 0.375rem; /* Borda arredondada */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    border-left: 5px solid var(--color-secondary); /* Detalhe na cor pêssego */
+    transition: all 0.3s ease;
+}
+
+.aroma-list li:hover {
+     transform: translateY(-3px); /* Efeito de "levantar" sutil */
+     box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+     border-left-color: var(--color-primary); /* Muda a cor da borda no hover */
+}
+
+.aroma-list li h5 {
+    color: var(--color-primary); /* Título com a cor primária */
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.aroma-list li p {
+    margin-bottom: 0;
+    color: #555;
+    font-size: 0.95rem;
+}
+
+
+/* --- 5. Processo --- */
+.feature-icon {
+    /* Estilo para os ícones (placeholder) */
+    font-size: 2.5rem;
+    color: var(--color-primary);
+}
+
+/* --- 6. Depoimentos --- */
+.testimonial-card {
+    border: 1px solid var(--color-secondary);
+    background-color: var(--color-white);
+}
+
+.testimonial-card .blockquote-footer {
+    color: var(--color-primary);
+}
+
+.testimonial-card .blockquote p {
+    font-style: italic;
+}
+
+/* --- 7. CTA --- */
+.cta-section {
+    background-color: var(--color-primary); /* Fundo terracota */
+}
+
+.cta-section .btn-light {
+    font-weight: 700;
+    color: var(--color-primary); /* Texto do botão na cor primária */
+}
+
+/* --- 8. Rodapé --- */
+footer {
+    background-color: #f8f9fa; /* Um cinza bem leve */
+    color: #6c757d;
+    font-size: 0.9rem;
+}
